@@ -16,18 +16,20 @@ namespace OpenStackAPIs
         ViewLog viewLog;
         Network network;
         Instance instance;
+        Account account;
 
         public Home(OpenStackAPIs mainForm)
         {
             InitializeComponent();
-            this.mainForm = mainForm; 
+            this.mainForm = mainForm;
         }
 
         private void Home_Load(object sender, EventArgs e)
         {
-            viewLog = new ViewLog();
+            viewLog = new ViewLog(mainForm);
             network = new Network(mainForm, viewLog);
             instance = new Instance(mainForm, viewLog);
+            account = new Account(mainForm);
 
             btnNetwork_Click(null, null);
         }
@@ -47,6 +49,12 @@ namespace OpenStackAPIs
         private void lblLog_Click(object sender, EventArgs e)
         {
             viewLog.Show();
+        }
+
+        private void btnAccount_Click(object sender, EventArgs e)
+        {
+            pnContent.Controls.Clear();
+            pnContent.Controls.Add(account);
         }
     }
 }

@@ -31,9 +31,10 @@
             this.pnHome = new Guna.UI2.WinForms.Guna2Panel();
             this.pnContent = new Guna.UI2.WinForms.Guna2Panel();
             this.pnSidebar = new Guna.UI2.WinForms.Guna2Panel();
+            this.lblLog = new System.Windows.Forms.Label();
             this.btnInstance = new Guna.UI2.WinForms.Guna2Button();
             this.btnNetwork = new Guna.UI2.WinForms.Guna2Button();
-            this.lblLog = new System.Windows.Forms.Label();
+            this.btnAccount = new Guna.UI2.WinForms.Guna2Button();
             this.pnHome.SuspendLayout();
             this.pnSidebar.SuspendLayout();
             this.SuspendLayout();
@@ -58,12 +59,25 @@
             // pnSidebar
             // 
             this.pnSidebar.Controls.Add(this.lblLog);
+            this.pnSidebar.Controls.Add(this.btnAccount);
             this.pnSidebar.Controls.Add(this.btnInstance);
             this.pnSidebar.Controls.Add(this.btnNetwork);
             this.pnSidebar.Location = new System.Drawing.Point(0, 0);
             this.pnSidebar.Name = "pnSidebar";
             this.pnSidebar.Size = new System.Drawing.Size(280, 883);
             this.pnSidebar.TabIndex = 0;
+            // 
+            // lblLog
+            // 
+            this.lblLog.AutoSize = true;
+            this.lblLog.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.lblLog.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Underline);
+            this.lblLog.Location = new System.Drawing.Point(14, 13);
+            this.lblLog.Name = "lblLog";
+            this.lblLog.Size = new System.Drawing.Size(91, 28);
+            this.lblLog.TabIndex = 54;
+            this.lblLog.Text = "View Log";
+            this.lblLog.Click += new System.EventHandler(this.lblLog_Click);
             // 
             // btnInstance
             // 
@@ -112,17 +126,28 @@
             this.btnNetwork.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
             this.btnNetwork.Click += new System.EventHandler(this.btnNetwork_Click);
             // 
-            // lblLog
+            // btnAccount
             // 
-            this.lblLog.AutoSize = true;
-            this.lblLog.Cursor = System.Windows.Forms.Cursors.Hand;
-            this.lblLog.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Underline);
-            this.lblLog.Location = new System.Drawing.Point(14, 13);
-            this.lblLog.Name = "lblLog";
-            this.lblLog.Size = new System.Drawing.Size(91, 28);
-            this.lblLog.TabIndex = 54;
-            this.lblLog.Text = "View Log";
-            this.lblLog.Click += new System.EventHandler(this.lblLog_Click);
+            this.btnAccount.Animated = true;
+            this.btnAccount.ButtonMode = Guna.UI2.WinForms.Enums.ButtonMode.RadioButton;
+            this.btnAccount.CheckedState.BorderColor = System.Drawing.Color.Black;
+            this.btnAccount.CheckedState.FillColor = System.Drawing.SystemColors.ControlLight;
+            this.btnAccount.CheckedState.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnAccount.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnAccount.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnAccount.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnAccount.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnAccount.FillColor = System.Drawing.Color.Transparent;
+            this.btnAccount.Font = new System.Drawing.Font("Segoe UI", 12F);
+            this.btnAccount.ForeColor = System.Drawing.Color.Black;
+            this.btnAccount.HoverState.FillColor = System.Drawing.Color.LightGray;
+            this.btnAccount.Location = new System.Drawing.Point(0, 278);
+            this.btnAccount.Name = "btnAccount";
+            this.btnAccount.Size = new System.Drawing.Size(280, 63);
+            this.btnAccount.TabIndex = 0;
+            this.btnAccount.Text = "Account";
+            this.btnAccount.TextAlign = System.Windows.Forms.HorizontalAlignment.Left;
+            this.btnAccount.Click += new System.EventHandler(this.btnAccount_Click);
             // 
             // Home
             // 
@@ -147,5 +172,6 @@
         private Guna.UI2.WinForms.Guna2Button btnNetwork;
         private Guna.UI2.WinForms.Guna2Button btnInstance;
         private System.Windows.Forms.Label lblLog;
+        private Guna.UI2.WinForms.Guna2Button btnAccount;
     }
 }

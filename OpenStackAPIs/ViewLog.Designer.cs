@@ -66,7 +66,7 @@
             this.Name = "ViewLog";
             this.Text = "ViewLog";
             this.TopMost = true;
-            this.Load += new System.EventHandler(this.ViewLog_Load);
+            this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.ViewLog_FormClosing);
             this.guna2Panel1.ResumeLayout(false);
             ((System.ComponentModel.ISupportInitialize)(this.dgvLog)).EndInit();
             this.ResumeLayout(false);

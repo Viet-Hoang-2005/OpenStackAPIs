@@ -31,12 +31,10 @@
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(OpenStackAPIs));
             this.pnHome = new Guna.UI2.WinForms.Guna2Panel();
             this.pnLogin = new Guna.UI2.WinForms.Guna2Panel();
-            this.pnHome.SuspendLayout();
             this.SuspendLayout();
             // 
             // pnHome
             // 
-            this.pnHome.Controls.Add(this.pnLogin);
             this.pnHome.Dock = System.Windows.Forms.DockStyle.Fill;
             this.pnHome.Location = new System.Drawing.Point(0, 0);
             this.pnHome.Name = "pnHome";
@@ -55,19 +53,19 @@
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1553, 883);
+            this.Controls.Add(this.pnLogin);
             this.Controls.Add(this.pnHome);
             this.Icon = ((System.Drawing.Icon)(resources.GetObject("$this.Icon")));
             this.Name = "OpenStackAPIs";
             this.StartPosition = System.Windows.Forms.FormStartPosition.CenterScreen;
             this.Text = "OpenStackAPIs";
-            this.pnHome.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
 
         #endregion
-        private Guna.UI2.WinForms.Guna2Panel pnLogin;
         public Guna.UI2.WinForms.Guna2Panel pnHome;
+        public Guna.UI2.WinForms.Guna2Panel pnLogin;
     }
 }
 

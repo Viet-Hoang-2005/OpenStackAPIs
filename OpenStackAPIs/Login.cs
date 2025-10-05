@@ -68,12 +68,19 @@ namespace OpenStackAPIs
                                 MessageBox.Show($"Login thất bại (unscoped): {(int)res1.StatusCode}\n{await res1.Content.ReadAsStringAsync()}");
                                 return;
                             }
+
                             if (!res1.Headers.TryGetValues("X-Subject-Token", out var vals1))
                             {
                                 MessageBox.Show("Không thấy X-Subject-Token (unscoped).");
                                 return;
                             }
+
                             string unscopedToken = vals1.First();
+                            string userInfoJson = await res1.Content.ReadAsStringAsync();
+                            var joUser = JObject.Parse(userInfoJson);
+                            
+                            string userId = (string)joUser["token"]["user"]["id"];
+                            string userNameResp = (string)joUser["token"]["user"]["name"];
 
                             using (var reqProjects = new HttpRequestMessage(HttpMethod.Get, "https://cloud-identity.uitiot.vn/v3/auth/projects"))
                             {
@@ -85,15 +92,17 @@ namespace OpenStackAPIs
                                         MessageBox.Show($"Không lấy được danh sách projects: {(int)resProj.StatusCode}\n{await resProj.Content.ReadAsStringAsync()}");
                                         return;
                                     }
-                                    var joProj = JObject.Parse(await resProj.Content.ReadAsStringAsync());
 
+                                    var joProj = JObject.Parse(await resProj.Content.ReadAsStringAsync());
                                     var firstProj = joProj["projects"]?.FirstOrDefault();
                                     if (firstProj == null)
                                     {
                                         MessageBox.Show("Tài khoản không có project nào.");
                                         return;
                                     }
+
                                     string projectId = (string)firstProj["id"];
+                                    string projectName = (string)firstProj["name"];
 
                                     var bodyScoped = new
                                     {
@@ -122,17 +131,25 @@ namespace OpenStackAPIs
                                                 MessageBox.Show($"Login thất bại (scoped): {(int)res2.StatusCode}\n{await res2.Content.ReadAsStringAsync()}");
                                                 return;
                                             }
+
                                             if (!res2.Headers.TryGetValues("X-Subject-Token", out var vals2))
                                             {
                                                 MessageBox.Show("Không thấy X-Subject-Token (scoped).");
                                                 return;
                                             }
+
                                             string scopedToken = vals2.First();
 
                                             mainForm.tokenUser = scopedToken;
+                                            mainForm.userId = userId;
+                                            mainForm.userName = userNameResp;
                                             mainForm.projectId = projectId;
+                                            mainForm.projectName = projectName;
 
                                             Home home = new Home(mainForm);
+                                            mainForm.pnLogin.Controls.Clear();
+                                            mainForm.pnLogin.Visible = false;
+
                                             mainForm.pnHome.Controls.Clear();
                                             mainForm.pnHome.Controls.Add(home);
                                         }
@@ -148,6 +165,7 @@ namespace OpenStackAPIs
                 MessageBox.Show("Lỗi: " + ex.Message);
             }
         }
+
 
         private void tbNameUser_KeyDown(object sender, KeyEventArgs e)
         {

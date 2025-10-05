@@ -47,6 +47,7 @@
             this.tbPortID = new Guna.UI2.WinForms.Guna2TextBox();
             this.tbName = new Guna.UI2.WinForms.Guna2TextBox();
             this.lblInstance = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.guna2Separator1 = new Guna.UI2.WinForms.Guna2Separator();
             this.pnInstance.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvInstance)).BeginInit();
             this.SuspendLayout();
@@ -54,6 +55,7 @@
             // pnInstance
             // 
             this.pnInstance.AutoScroll = true;
+            this.pnInstance.Controls.Add(this.guna2Separator1);
             this.pnInstance.Controls.Add(this.dgvInstance);
             this.pnInstance.Controls.Add(this.cbKeyPairs);
             this.pnInstance.Controls.Add(this.cbSecurityGroup);
@@ -87,7 +89,8 @@
             this.dgvInstance.RowHeadersWidth = 51;
             this.dgvInstance.RowTemplate.Height = 24;
             this.dgvInstance.Size = new System.Drawing.Size(1113, 307);
-            this.dgvInstance.TabIndex = 106;
+            this.dgvInstance.TabIndex = 7;
+            this.dgvInstance.TabStop = false;
             // 
             // cbKeyPairs
             // 
@@ -104,7 +107,7 @@
             this.cbKeyPairs.Location = new System.Drawing.Point(284, 424);
             this.cbKeyPairs.Name = "cbKeyPairs";
             this.cbKeyPairs.Size = new System.Drawing.Size(880, 36);
-            this.cbKeyPairs.TabIndex = 105;
+            this.cbKeyPairs.TabIndex = 3;
             // 
             // cbSecurityGroup
             // 
@@ -121,7 +124,7 @@
             this.cbSecurityGroup.Location = new System.Drawing.Point(284, 324);
             this.cbSecurityGroup.Name = "cbSecurityGroup";
             this.cbSecurityGroup.Size = new System.Drawing.Size(880, 36);
-            this.cbSecurityGroup.TabIndex = 104;
+            this.cbSecurityGroup.TabIndex = 2;
             // 
             // cbFlavors
             // 
@@ -138,7 +141,7 @@
             this.cbFlavors.Location = new System.Drawing.Point(284, 230);
             this.cbFlavors.Name = "cbFlavors";
             this.cbFlavors.Size = new System.Drawing.Size(880, 36);
-            this.cbFlavors.TabIndex = 103;
+            this.cbFlavors.TabIndex = 1;
             // 
             // cbImages
             // 
@@ -155,7 +158,7 @@
             this.cbImages.Location = new System.Drawing.Point(284, 137);
             this.cbImages.Name = "cbImages";
             this.cbImages.Size = new System.Drawing.Size(880, 36);
-            this.cbImages.TabIndex = 102;
+            this.cbImages.TabIndex = 0;
             // 
             // btnClear
             // 
@@ -173,6 +176,7 @@
             this.btnClear.Name = "btnClear";
             this.btnClear.Size = new System.Drawing.Size(105, 63);
             this.btnClear.TabIndex = 101;
+            this.btnClear.TabStop = false;
             this.btnClear.Text = "Clear";
             // 
             // btnCreate
@@ -191,6 +195,7 @@
             this.btnCreate.Name = "btnCreate";
             this.btnCreate.Size = new System.Drawing.Size(105, 63);
             this.btnCreate.TabIndex = 100;
+            this.btnCreate.TabStop = false;
             this.btnCreate.Text = "Create";
             this.btnCreate.Click += new System.EventHandler(this.btnCreate_Click);
             // 
@@ -202,6 +207,7 @@
             this.lblCustomScript.Name = "lblCustomScript";
             this.lblCustomScript.Size = new System.Drawing.Size(130, 30);
             this.lblCustomScript.TabIndex = 98;
+            this.lblCustomScript.TabStop = false;
             this.lblCustomScript.Text = "Custom Script:";
             // 
             // lblPortID
@@ -212,6 +218,7 @@
             this.lblPortID.Name = "lblPortID";
             this.lblPortID.Size = new System.Drawing.Size(68, 30);
             this.lblPortID.TabIndex = 97;
+            this.lblPortID.TabStop = false;
             this.lblPortID.Text = "Port ID:";
             // 
             // guna2HtmlLabel1
@@ -222,6 +229,7 @@
             this.guna2HtmlLabel1.Name = "guna2HtmlLabel1";
             this.guna2HtmlLabel1.Size = new System.Drawing.Size(85, 30);
             this.guna2HtmlLabel1.TabIndex = 96;
+            this.guna2HtmlLabel1.TabStop = false;
             this.guna2HtmlLabel1.Text = "Key Pairs:";
             // 
             // lblName
@@ -232,6 +240,7 @@
             this.lblName.Name = "lblName";
             this.lblName.Size = new System.Drawing.Size(59, 30);
             this.lblName.TabIndex = 95;
+            this.lblName.TabStop = false;
             this.lblName.Text = "Name:";
             // 
             // lblSecurityGroup
@@ -242,6 +251,7 @@
             this.lblSecurityGroup.Name = "lblSecurityGroup";
             this.lblSecurityGroup.Size = new System.Drawing.Size(146, 30);
             this.lblSecurityGroup.TabIndex = 94;
+            this.lblSecurityGroup.TabStop = false;
             this.lblSecurityGroup.Text = "Security Groups:";
             // 
             // lblFlavors
@@ -252,6 +262,7 @@
             this.lblFlavors.Name = "lblFlavors";
             this.lblFlavors.Size = new System.Drawing.Size(69, 30);
             this.lblFlavors.TabIndex = 93;
+            this.lblFlavors.TabStop = false;
             this.lblFlavors.Text = "Flavors:";
             // 
             // lblImage
@@ -286,7 +297,7 @@
             this.tbCustomScript.ScrollBars = System.Windows.Forms.ScrollBars.Both;
             this.tbCustomScript.SelectedText = "";
             this.tbCustomScript.Size = new System.Drawing.Size(880, 111);
-            this.tbCustomScript.TabIndex = 91;
+            this.tbCustomScript.TabIndex = 6;
             this.tbCustomScript.TextOffset = new System.Drawing.Point(15, 0);
             // 
             // tbPortID
@@ -309,7 +320,7 @@
             this.tbPortID.PlaceholderText = "";
             this.tbPortID.SelectedText = "";
             this.tbPortID.Size = new System.Drawing.Size(880, 60);
-            this.tbPortID.TabIndex = 90;
+            this.tbPortID.TabIndex = 5;
             this.tbPortID.TextOffset = new System.Drawing.Point(15, 0);
             // 
             // tbName
@@ -332,7 +343,7 @@
             this.tbName.PlaceholderText = "";
             this.tbName.SelectedText = "";
             this.tbName.Size = new System.Drawing.Size(880, 60);
-            this.tbName.TabIndex = 92;
+            this.tbName.TabIndex = 4;
             this.tbName.TextOffset = new System.Drawing.Point(15, 0);
             // 
             // lblInstance
@@ -343,7 +354,17 @@
             this.lblInstance.Name = "lblInstance";
             this.lblInstance.Size = new System.Drawing.Size(150, 56);
             this.lblInstance.TabIndex = 89;
+            this.lblInstance.TabStop = false;
             this.lblInstance.Text = "Instance";
+            // 
+            // guna2Separator1
+            // 
+            this.guna2Separator1.FillColor = System.Drawing.Color.Black;
+            this.guna2Separator1.Location = new System.Drawing.Point(46, 89);
+            this.guna2Separator1.Name = "guna2Separator1";
+            this.guna2Separator1.Size = new System.Drawing.Size(1116, 10);
+            this.guna2Separator1.TabIndex = 20;
+            this.guna2Separator1.TabStop = false;
             // 
             // Instance
             // 
@@ -381,5 +402,6 @@
         private Guna.UI2.WinForms.Guna2TextBox tbPortID;
         private Guna.UI2.WinForms.Guna2TextBox tbName;
         private Guna.UI2.WinForms.Guna2HtmlLabel lblInstance;
+        private Guna.UI2.WinForms.Guna2Separator guna2Separator1;
     }
 }

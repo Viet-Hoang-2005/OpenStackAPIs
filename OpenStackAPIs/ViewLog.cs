@@ -15,14 +15,17 @@ namespace OpenStackAPIs
 {
     public partial class ViewLog: Form
     {
+        OpenStackAPIs mainForm;
         private readonly BindingList<LogEntry> Logs = new BindingList<LogEntry>();
-        public ViewLog()
+        public ViewLog(OpenStackAPIs mainForm)
         {
             InitializeComponent();
-
+            this.mainForm = mainForm;
+            
             dgvLog.AutoGenerateColumns = true;
             dgvLog.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
         }
+
         public void WriteLog(string action, string status, string detail)
         {
             Logs.Add(new LogEntry
@@ -40,9 +43,10 @@ namespace OpenStackAPIs
             }
         }
 
-        private void ViewLog_Load(object sender, EventArgs e)
+        private void ViewLog_FormClosing(object sender, FormClosingEventArgs e)
         {
-            
+            e.Cancel = true;
+            this.Hide();
         }
     }
 }

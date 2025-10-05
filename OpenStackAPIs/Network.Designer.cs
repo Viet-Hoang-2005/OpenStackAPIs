@@ -54,12 +54,13 @@
             this.guna2Separator2 = new Guna.UI2.WinForms.Guna2Separator();
             this.guna2Separator1 = new Guna.UI2.WinForms.Guna2Separator();
             this.dgvNetworks = new System.Windows.Forms.DataGridView();
-            this.btnRefresh = new Guna.UI2.WinForms.Guna2Button();
             this.guna2HtmlLabel7 = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.tbFixedID = new Guna.UI2.WinForms.Guna2TextBox();
             this.guna2HtmlLabel6 = new Guna.UI2.WinForms.Guna2HtmlLabel();
             this.tbNetworkID = new Guna.UI2.WinForms.Guna2TextBox();
             this.guna2HtmlLabel8 = new Guna.UI2.WinForms.Guna2HtmlLabel();
+            this.guna2Separator3 = new Guna.UI2.WinForms.Guna2Separator();
+            this.btnRefresh = new Guna.UI2.WinForms.Guna2Button();
             this.pnNetwork.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)(this.dgvNetworks)).BeginInit();
             this.SuspendLayout();
@@ -205,7 +206,7 @@
             // 
             this.guna2HtmlLabel5.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel5.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel5.Location = new System.Drawing.Point(50, 601);
+            this.guna2HtmlLabel5.Location = new System.Drawing.Point(46, 601);
             this.guna2HtmlLabel5.Name = "guna2HtmlLabel5";
             this.guna2HtmlLabel5.Size = new System.Drawing.Size(76, 56);
             this.guna2HtmlLabel5.TabIndex = 24;
@@ -358,7 +359,7 @@
             // 
             this.guna2HtmlLabel1.BackColor = System.Drawing.Color.Transparent;
             this.guna2HtmlLabel1.Font = new System.Drawing.Font("Segoe UI", 24F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.guna2HtmlLabel1.Location = new System.Drawing.Point(50, 208);
+            this.guna2HtmlLabel1.Location = new System.Drawing.Point(46, 208);
             this.guna2HtmlLabel1.Name = "guna2HtmlLabel1";
             this.guna2HtmlLabel1.Size = new System.Drawing.Size(129, 56);
             this.guna2HtmlLabel1.TabIndex = 18;
@@ -434,6 +435,7 @@
             // 
             this.pnNetwork.AutoScroll = true;
             this.pnNetwork.Controls.Add(this.guna2Separator2);
+            this.pnNetwork.Controls.Add(this.guna2Separator3);
             this.pnNetwork.Controls.Add(this.guna2Separator1);
             this.pnNetwork.Controls.Add(this.dgvNetworks);
             this.pnNetwork.Controls.Add(this.cbSubnet);
@@ -472,18 +474,18 @@
             // guna2Separator2
             // 
             this.guna2Separator2.FillColor = System.Drawing.Color.Black;
-            this.guna2Separator2.Location = new System.Drawing.Point(50, 663);
+            this.guna2Separator2.Location = new System.Drawing.Point(46, 663);
             this.guna2Separator2.Name = "guna2Separator2";
-            this.guna2Separator2.Size = new System.Drawing.Size(1116, 10);
+            this.guna2Separator2.Size = new System.Drawing.Size(1120, 10);
             this.guna2Separator2.TabIndex = 56;
             this.guna2Separator2.TabStop = false;
             // 
             // guna2Separator1
             // 
             this.guna2Separator1.FillColor = System.Drawing.Color.Black;
-            this.guna2Separator1.Location = new System.Drawing.Point(50, 270);
+            this.guna2Separator1.Location = new System.Drawing.Point(46, 270);
             this.guna2Separator1.Name = "guna2Separator1";
-            this.guna2Separator1.Size = new System.Drawing.Size(1116, 10);
+            this.guna2Separator1.Size = new System.Drawing.Size(1120, 10);
             this.guna2Separator1.TabIndex = 19;
             this.guna2Separator1.TabStop = false;
             // 
@@ -499,28 +501,6 @@
             this.dgvNetworks.Size = new System.Drawing.Size(1116, 520);
             this.dgvNetworks.TabIndex = 30;
             this.dgvNetworks.TabStop = false;
-            // 
-            // btnRefresh
-            // 
-            this.btnRefresh.Animated = true;
-            this.btnRefresh.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.btnRefresh.BorderRadius = 25;
-            this.btnRefresh.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
-            this.btnRefresh.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
-            this.btnRefresh.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
-            this.btnRefresh.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
-            this.btnRefresh.FillColor = System.Drawing.Color.White;
-            this.btnRefresh.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.btnRefresh.ForeColor = System.Drawing.Color.Black;
-            this.btnRefresh.HoverState.FillColor = System.Drawing.Color.SkyBlue;
-            this.btnRefresh.Image = global::OpenStackAPIs.Properties.Resources.Refresh;
-            this.btnRefresh.ImageSize = new System.Drawing.Size(40, 40);
-            this.btnRefresh.Location = new System.Drawing.Point(1116, 1124);
-            this.btnRefresh.Name = "btnRefresh";
-            this.btnRefresh.Size = new System.Drawing.Size(50, 50);
-            this.btnRefresh.TabIndex = 15;
-            this.btnRefresh.TabStop = false;
-            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click);
             // 
             // guna2HtmlLabel7
             // 
@@ -601,6 +581,37 @@
             this.guna2HtmlLabel8.TabStop = false;
             this.guna2HtmlLabel8.Text = "List network";
             // 
+            // guna2Separator3
+            // 
+            this.guna2Separator3.FillColor = System.Drawing.Color.Black;
+            this.guna2Separator3.Location = new System.Drawing.Point(46, 89);
+            this.guna2Separator3.Name = "guna2Separator3";
+            this.guna2Separator3.Size = new System.Drawing.Size(1120, 10);
+            this.guna2Separator3.TabIndex = 19;
+            this.guna2Separator3.TabStop = false;
+            // 
+            // btnRefresh
+            // 
+            this.btnRefresh.Animated = true;
+            this.btnRefresh.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
+            this.btnRefresh.BorderRadius = 25;
+            this.btnRefresh.DisabledState.BorderColor = System.Drawing.Color.DarkGray;
+            this.btnRefresh.DisabledState.CustomBorderColor = System.Drawing.Color.DarkGray;
+            this.btnRefresh.DisabledState.FillColor = System.Drawing.Color.FromArgb(((int)(((byte)(169)))), ((int)(((byte)(169)))), ((int)(((byte)(169)))));
+            this.btnRefresh.DisabledState.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(141)))), ((int)(((byte)(141)))), ((int)(((byte)(141)))));
+            this.btnRefresh.FillColor = System.Drawing.Color.White;
+            this.btnRefresh.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.btnRefresh.ForeColor = System.Drawing.Color.Black;
+            this.btnRefresh.HoverState.FillColor = System.Drawing.Color.SkyBlue;
+            this.btnRefresh.Image = global::OpenStackAPIs.Properties.Resources.Refresh;
+            this.btnRefresh.ImageSize = new System.Drawing.Size(40, 40);
+            this.btnRefresh.Location = new System.Drawing.Point(1116, 1124);
+            this.btnRefresh.Name = "btnRefresh";
+            this.btnRefresh.Size = new System.Drawing.Size(50, 50);
+            this.btnRefresh.TabIndex = 15;
+            this.btnRefresh.TabStop = false;
+            this.btnRefresh.Click += new System.EventHandler(this.btnRefresh_Click);
+            // 
             // Network
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
@@ -649,5 +660,6 @@
         private Guna.UI2.WinForms.Guna2Separator guna2Separator1;
         private Guna.UI2.WinForms.Guna2Button btnRefresh;
         private Guna.UI2.WinForms.Guna2Panel pnNetwork;
+        private Guna.UI2.WinForms.Guna2Separator guna2Separator3;
     }
 }

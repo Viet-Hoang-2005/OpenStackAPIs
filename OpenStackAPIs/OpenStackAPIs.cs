@@ -13,11 +13,18 @@ namespace OpenStackAPIs
     public partial class OpenStackAPIs: Form
     {
         public string tokenUser = "";
+        public string userId = "";
+        public string userName = "";
         public string projectId = "";
-
+        public string projectName = "";
         public OpenStackAPIs()
         {
             InitializeComponent();
+            showLogin();
+        }
+
+        public void showLogin()
+        {
             Login login = new Login(this);
             pnLogin.Controls.Clear();
             pnLogin.Controls.Add(login);

@@ -31,6 +31,10 @@ namespace OpenStackAPIs
             this.mainForm = mainForm;
         }
 
+        public void setviewLog(ViewLog viewLog)
+        {
+            this.viewLog = viewLog;
+        }
         public class InstanceEntry
         {
             public string Id { get; set; }

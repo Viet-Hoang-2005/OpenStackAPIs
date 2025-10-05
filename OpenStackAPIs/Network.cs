@@ -29,8 +29,12 @@ namespace OpenStackAPIs
             this.viewLog = viewLog;
 
             dgvNetworks.AutoGenerateColumns = true;
-
             dgvNetworks.AutoSizeColumnsMode = DataGridViewAutoSizeColumnsMode.Fill;
+        }
+
+        public void setviewLog(ViewLog viewLog)
+        {
+            this.viewLog = viewLog;
         }
 
         public class NetworkEntry
